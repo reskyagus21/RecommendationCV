@@ -1,0 +1,8 @@
+fastapi
+python-multipart
+pdfplumber
+uvicorn
+sentence-transformers
+faiss-cpu
+numpy
+streamlit
